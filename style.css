@@ -1,0 +1,102 @@
+body{
+   background-color: #000;
+   margin: 0;
+    
+}
+
+header h1{
+    background-color: rgb(9, 143, 60);
+    text-align: center;
+    color: #fff;
+    padding: 30px;
+    margin: 0;
+}
+
+main .class-name{
+    text-align: center;
+    color: #fff;
+    background-color: rgb(6, 143, 143);
+    padding: 20px 0;
+    width: 100%;
+    font-size: 20px;
+}
+
+main{
+    margin: -22px 0;
+}
+
+main .bingkai{
+    display: flex;
+    overflow: scroll;
+    width: 100%;
+    height: auto;
+    background-attachment: fixed;
+    background-image: url(img/1.jpg);
+    margin: -13px 0;
+}
+
+main .bingkai a img{
+    width: 100px;
+ }
+
+.logo{
+    width: 130px;
+    height: fit-content;
+    padding: 10px;
+    margin: 5px 15px;
+    border-radius: 10px;;
+}
+
+.logo-image{
+     margin: 0 0;
+}
+
+main .bingkai .logo a .no-image{
+    background-color: rgb(119, 60, 60);
+    width: 100px;
+    padding: 10px;
+    line-height: 25px;
+    /* margin: 5px; */
+    /* margin: 0 10px 0 0; */
+    border-radius: 10px;
+}
+
+main .bingkai .logo a{
+    text-decoration: none;
+    color: #fff;
+    text-align: center;
+}
+
+footer{
+    font-size: 18px;
+    background-color: #515151;
+    color: #e9e6e6;
+    padding: 7px;
+    margin: 20px 0 0 0;
+    width: auto;
+    text-transform: uppercase;
+    position: relative;
+}
+
+footer .pengembang{
+    text-align: center;
+    font-weight: bold;
+}
+
+footer .email{
+    font-size: 13px;
+}
+
+footer .email a{
+    color: #0a29b4;
+    font-weight: bold;
+    text-transform: lowercase;
+}
+
+
+ @media only screen and (max-width: 500px) {
+    .bingkai .logo{
+        width: 100px;
+    }
+}
+
